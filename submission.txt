@@ -1,0 +1,2 @@
+[Product] photographed with [lighting] lighting, set against a [background] background, captured from a [camera angle] angle using a [lens] lens, styled in [style] style with [props] props.
+Example: A sleek stainless-steel water bottle photographed with soft diffused lighting, set against a matte white background, captured from a 45° angle using an 85mm prime lens, styled in minimalist style with a single sprig of mint as prop.
